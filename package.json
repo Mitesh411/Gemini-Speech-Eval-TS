@@ -1,0 +1,25 @@
+{
+  "name": "gemini-speech-eval-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:live": "RUN_LIVE_TESTS=true vitest run tests/gemini-live.test.ts",
+    "deepeval": "deepeval test run tests/deepeval.test.ts",
+    "promptfoo": "promptfoo eval -c promptfooconfig.yaml --no-cache -o artifacts/promptfoo-results.json",
+    "promptfoo:view": "promptfoo view"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "dotenv": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "deepeval": "latest",
+    "promptfoo": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
